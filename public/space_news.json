@@ -1,5 +1,45 @@
 [
   {
+    "id": 40998,
+    "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+    "authors": [
+      {
+        "name": "Eleanor Day",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+    "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185.jpeg",
+    "news_site": "NASASpaceflight",
+    "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo…\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
+    "published_at": "2026-11-28T21:44:33Z",
+    "updated_at": "2026-11-28T21:50:20.029829Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 40996,
+    "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+    "authors": [
+      {
+        "name": "Will Robinson-Smith",
+        "socials": null
+      }
+    ],
+    "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127_Cygnus_NG-25.jpeg",
+    "news_site": "Spaceflight Now",
+    "summary": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC). ",
+    "published_at": "2026-11-28T19:17:04Z",
+    "updated_at": "2026-11-28T19:20:31.342676Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC). "
+  },
+  {
     "id": 40995,
     "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
     "authors": [
@@ -18,6 +58,26 @@
     "launches": [],
     "events": [],
     "detailed_news": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled during a window that opens at 8:39 p.m. PST / 11:39 p.m. EST on Nov. 28 (0439 UTC on Nov. 29). "
+  },
+  {
+    "id": 40997,
+    "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+    "authors": [
+      {
+        "name": "Will Robinson-Smith",
+        "socials": null
+      }
+    ],
+    "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127-Night-Owls-Never-Sleep.jpg",
+    "news_site": "Spaceflight Now",
+    "summary": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26). ",
+    "published_at": "2026-11-28T10:11:47Z",
+    "updated_at": "2026-11-28T19:20:31.363836Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26). "
   },
   {
     "id": 40994,
@@ -913,65 +973,5 @@
     ],
     "events": [],
     "detailed_news": ""
-  },
-  {
-    "id": 40950,
-    "title": "Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits",
-    "authors": [
-      {
-        "name": "Chris Bergin",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasaspaceflight.com/2026/11/northrop-sixth-f9-cygnus-antares-waits/",
-    "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-23-23-17-33-712.jpg",
-    "news_site": "NASASpaceflight",
-    "summary": "Northrop Grumman has contracted a sixth Falcon 9 launch for its Cygnus resupply spacecraft, extending…\nThe post Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits appeared first on NASASpaceFlight.com.",
-    "published_at": "2026-11-23T23:28:00Z",
-    "updated_at": "2026-11-23T23:31:13.866016Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": "Northrop Grumman has contracted a sixth Falcon 9 launch for its Cygnus resupply spacecraft, extending…\nThe post Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits appeared first on NASASpaceFlight.com."
-  },
-  {
-    "id": 40949,
-    "title": "Live coverage: SpaceX to launch classified payload for the U.S. Space Force",
-    "authors": [
-      {
-        "name": "Will Robinson-Smith",
-        "socials": null
-      }
-    ],
-    "url": "https://spaceflightnow.com/2026/11/23/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-3/",
-    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/06/20260618_Falcon-9_NROL-179.jpeg",
-    "news_site": "Spaceflight Now",
-    "summary": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC). ",
-    "published_at": "2026-11-23T22:21:32Z",
-    "updated_at": "2026-11-23T22:30:44.668414Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": "The mission is the third in a series of flights for the U.S. Space Force with a ‘TH’ designation in public filings. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 7:55 a.m. PST (10:55 a.m. EST / 1555 UTC). "
-  },
-  {
-    "id": 40948,
-    "title": "Live coverage: Arianespace to launch Amazon Leo sats amid rocket crunch",
-    "authors": [
-      {
-        "name": "Will Robinson-Smith",
-        "socials": null
-      }
-    ],
-    "url": "https://spaceflightnow.com/2026/11/23/live-coverage-arianespaces-launches-amazon-leo-sats-amid-rocket-crunch/",
-    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261122_LE-04_fairing.jpeg",
-    "news_site": "Spaceflight Now",
-    "summary": "The Leo Europe 4 mission will the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana is scheduled during a window that opens at 8:09 a.m. Kourou Time (6:09 a.m. EST / 1109 UTC). ",
-    "published_at": "2026-11-23T22:14:49Z",
-    "updated_at": "2026-11-23T22:20:37.505619Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": "The Leo Europe 4 mission will the fourth flight of Amazon Leo satellites on an Ariane 6 rocket and the 16th launch for the constellation. Liftoff from Europe’s Spaceport in French Guiana is scheduled during a window that opens at 8:09 a.m. Kourou Time (6:09 a.m. EST / 1109 UTC). "
   }
 ]
