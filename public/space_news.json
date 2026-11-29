@@ -1,5 +1,45 @@
 [
   {
+    "id": 41001,
+    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
+    "news_site": "NASA",
+    "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
+    "published_at": "2026-11-29T20:17:39Z",
+    "updated_at": "2026-11-29T20:20:10.843418Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41000,
+    "title": "What’s Happening in Space Policy November 29-December 5, 2026",
+    "authors": [
+      {
+        "name": "Marcia Smith",
+        "socials": null
+      }
+    ],
+    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/",
+    "image_url": "https://spacepolicyonline.com/wp-content/uploads/2026/11/House-2027-schedule-266x300.jpg",
+    "news_site": "SpacePolicyOnline.com",
+    "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of November 29-December 5, 2026 and any insight we can offer about them. The House and Senate are in […]",
+    "published_at": "2026-11-29T18:38:06Z",
+    "updated_at": "2026-11-29T18:40:29.328193Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
     "id": 40999,
     "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
     "authors": [
@@ -914,56 +954,6 @@
     "summary": "The brilliant galaxy NGC 4394 with its distinct galactic bar takes center stage in this Hubble Space Telescope image",
     "published_at": "2026-11-24T13:58:28Z",
     "updated_at": "2026-11-24T14:40:20.293100Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 40953,
-    "title": "BepiColombo Enters Orbit Around Mercury Despite “Software Glitch”",
-    "authors": [
-      {
-        "name": "European Spaceflight",
-        "socials": null
-      }
-    ],
-    "url": "https://europeanspaceflight.com/bepicolombo-enters-orbit-around-mercury-despite-software-glitch/",
-    "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/11/BepiColombo-Enters-Orbit-Around-Mercury-Despite-Software-Glitch.webp",
-    "news_site": "European Spaceflight",
-    "summary": "The European Space Agency’s BepiColombo mission has successfully entered orbit around Mercury despite a software glitch that resulted in a shorter-than-planned thruster burn. According to the agency’s 23 November update, the BepiColombo spacecraft reoriented itself at 17:51 CET on 21 November, resulting in a planned loss of communications with Earth. At 19:24 CET, the spacecraft […]\r\nThe post BepiColombo Enters Orbit Around Mercury Despite “Software Glitch” appeared first on European Spaceflight.",
-    "published_at": "2026-11-24T08:50:01Z",
-    "updated_at": "2026-11-24T09:37:34.928520Z",
-    "featured": false,
-    "launches": [
-      {
-        "launch_id": "e81bd43b-6359-4436-911f-01888c3369ef",
-        "provider": "Launch Library 2"
-      }
-    ],
-    "events": [
-      {
-        "event_id": 394,
-        "provider": "Launch Library 2"
-      }
-    ],
-    "detailed_news": ""
-  },
-  {
-    "id": 40952,
-    "title": "APOD: 2026 November 24 – Galaxies Battle in the NGC 7771 Group",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-24-galaxies-battle-in-the-ngc-7771-group/",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/NGC7771group_Marinoni_1179.jpg",
-    "news_site": "NASA",
-    "summary": "APOD Science APOD APOD: 2026 November 24 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Galaxies Battle in […]",
-    "published_at": "2026-11-24T05:05:00Z",
-    "updated_at": "2026-11-24T09:34:41.740711Z",
     "featured": false,
     "launches": [],
     "events": [],
