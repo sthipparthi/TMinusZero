@@ -1,5 +1,65 @@
 [
   {
+    "id": 41010,
+    "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg",
+    "news_site": "NASA",
+    "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
+    "published_at": "2026-12-01T05:05:00Z",
+    "updated_at": "2026-12-01T05:50:12.630465Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41011,
+    "title": "Nor’easter Churns Atlantic Waters",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg",
+    "news_site": "NASA",
+    "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+    "published_at": "2026-12-01T05:00:00Z",
+    "updated_at": "2026-12-01T05:50:12.649431Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41009,
+    "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+    "authors": [
+      {
+        "name": "Justin Davenport",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+    "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/02/IMG_2706.jpeg",
+    "news_site": "NASASpaceflight",
+    "summary": "As 2026 draws toward its final month, this week features a relatively light menu of…\nThe post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com.",
+    "published_at": "2026-11-30T21:17:30Z",
+    "updated_at": "2026-11-30T21:20:20.688361Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "As 2026 draws toward its final month, this week features a relatively light menu of…\nThe post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com."
+  },
+  {
     "id": 41008,
     "title": "Hubble Studies Galaxy Similar to Milky Way",
     "authors": [
@@ -898,65 +958,5 @@
     "launches": [],
     "events": [],
     "detailed_news": "At 18:24 UTC on Saturday, Nov. 21, the European Space Agency (ESA) and the Japanese…\nThe post BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch appeared first on NASASpaceFlight.com."
-  },
-  {
-    "id": 40963,
-    "title": "Arianespace Completes 10th Ariane 6 Flight With Next Expected on 17 December",
-    "authors": [
-      {
-        "name": "European Spaceflight",
-        "socials": null
-      }
-    ],
-    "url": "https://europeanspaceflight.com/arianespace-completes-10th-ariane-6-flight-with-next-expected-on-17-december/",
-    "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Arianespace-Completes-10th-Ariane-6-Flight-With-Next-Expected-on-17-December.webp",
-    "news_site": "European Spaceflight",
-    "summary": "Arianespace has successfully completed the tenth flight of its Ariane 6 rocket, deploying another 36 Amazon Leo satellites into orbit. The rocket’s sixth and likely final flight of 2026 is currently expected to take place on 17 December. The Ariane 6 rocket lifted off from the Guiana Space Centre at 11:14 UTC on 24 November. […]\nThe post Arianespace Completes 10th Ariane 6 Flight With Next Expected on 17 December appeared first on European Spaceflight.",
-    "published_at": "2026-11-24T19:55:08Z",
-    "updated_at": "2026-11-24T20:00:24.926131Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 40961,
-    "title": "Amateur Astronomer? Be a Kilonova Catcher!",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher/",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NGC_4993.jpg",
-    "news_site": "NASA",
-    "summary": "Neutron stars are the ultra-dense, city-sized leftovers of dead stars. When they collide, they can release a brief flash of light called a kilonova. These immensely powerful events forge much of the universe’s gold, platinum and other heavy elements. Since a kilonova fades within days, astronomers have to find it fast, and no single observatory […]",
-    "published_at": "2026-11-24T19:19:52Z",
-    "updated_at": "2026-11-24T19:50:27.200267Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 40960,
-    "title": "NASA’s Northrop Grumman CRS-25 Mission Overview",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/ntv-ng-crs-25-falcon9-cygnus-overview-2160-dark.png",
-    "news_site": "NASA",
-    "summary": "NASA’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25, will deliver about 11,000 pounds of science and supplies to the International Space Station. The mission will be the third flight of the company’s Cygnus XL, the larger, more cargo-capable version of the company’s solar-powered spacecraft. The Cygnus XL will launch aboard a […]",
-    "published_at": "2026-11-24T19:09:16Z",
-    "updated_at": "2026-11-24T19:10:17.063509Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
   }
 ]
