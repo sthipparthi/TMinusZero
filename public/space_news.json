@@ -1,5 +1,105 @@
 [
   {
+    "id": 41091,
+    "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
+    "news_site": "NASA",
+    "summary": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity’s team recently came across shiny […]",
+    "published_at": "2026-12-08T16:58:13Z",
+    "updated_at": "2026-12-08T17:00:12.173764Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41090,
+    "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+    "authors": [
+      {
+        "name": "Craft Prospect",
+        "socials": null
+      }
+    ],
+    "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+    "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/White-CPL-Logo-2000-x-2000-px.png?fit=1024%2C1024&ssl=1",
+    "news_site": "SpaceNews",
+    "summary": "\nThe future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […]\nThe post Craft Prospect builds the foundations of Smart, Secure, Space appeared first on SpaceNews.",
+    "published_at": "2026-12-08T16:09:19Z",
+    "updated_at": "2026-12-08T16:10:29.278976Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41088,
+    "title": "ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation",
+    "authors": [
+      {
+        "name": "European Spaceflight",
+        "socials": null
+      }
+    ],
+    "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/",
+    "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Meets-With-French-Lawmaker-Pushing-for-its-Nationalisation.webp",
+    "news_site": "European Spaceflight",
+    "summary": "ArianeGroup has confirmed that it requested a meeting with French lawmaker Arnaud Saint-Martin, whose political party, La France Insoumise (LFI), has proposed bringing the company under state control. French news outlet BFM Business first reported on the planned meeting on 1 December, noting that Saint-Martin, who oversees the development of LFI’s space policy, was due […]\nThe post ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation appeared first on European Spaceflight.",
+    "published_at": "2026-12-08T15:31:30Z",
+    "updated_at": "2026-12-08T15:40:16.738829Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41087,
+    "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg",
+    "news_site": "NASA",
+    "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex […]",
+    "published_at": "2026-12-08T08:16:43Z",
+    "updated_at": "2026-12-08T08:50:11.454709Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41089,
+    "title": "Flooding Along the Saint Johns River",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122.jpg",
+    "news_site": "NASA",
+    "summary": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
+    "published_at": "2026-12-08T05:00:00Z",
+    "updated_at": "2026-12-08T15:50:13.778131Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
     "id": 41086,
     "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
     "authors": [
@@ -854,106 +954,6 @@
     "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
     "published_at": "2026-12-03T19:27:00Z",
     "updated_at": "2026-12-03T19:40:13.503510Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41043,
-    "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-    "authors": [
-      {
-        "name": "AdaCore",
-        "socials": null
-      }
-    ],
-    "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-    "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/adacore-square-logo.png?fit=1020%2C1024&ssl=1",
-    "news_site": "SpaceNews",
-    "summary": "\nSPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […]\nThe post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews.",
-    "published_at": "2026-12-03T18:19:00Z",
-    "updated_at": "2026-12-03T18:20:34.388223Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41042,
-    "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg",
-    "news_site": "NASA",
-    "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
-    "published_at": "2026-12-03T18:00:00Z",
-    "updated_at": "2026-12-03T18:00:23.667642Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41041,
-    "title": "I Am Artemis: Patricia Ortiz",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
-    "news_site": "NASA",
-    "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
-    "published_at": "2026-12-03T17:00:00Z",
-    "updated_at": "2026-12-03T17:00:19.061854Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41040,
-    "title": "The threats to space and the space industry in 2027",
-    "authors": [
-      {
-        "name": "SpaceNews Editor",
-        "socials": null
-      }
-    ],
-    "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
-    "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-icon-awarrds-2000-1500.jpg?fit=1024%2C768&ssl=1",
-    "news_site": "SpaceNews",
-    "summary": "\nIn this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two […]\nThe post The threats to space and the space industry in 2027 appeared first on SpaceNews.",
-    "published_at": "2026-12-03T16:44:38Z",
-    "updated_at": "2026-12-03T16:50:32.549833Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41039,
-    "title": "Astronaut Installs IROSA",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
-    "news_site": "NASA",
-    "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
-    "published_at": "2026-12-03T15:40:36Z",
-    "updated_at": "2026-12-03T15:50:44.012993Z",
     "featured": false,
     "launches": [],
     "events": [],
