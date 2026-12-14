@@ -1,5 +1,105 @@
 [
   {
+    "id": 41424,
+    "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+    "authors": [
+      {
+        "name": "Will Robinson-Smith",
+        "socials": null
+      }
+    ],
+    "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg",
+    "news_site": "Spaceflight Now",
+    "summary": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC). ",
+    "published_at": "2026-12-14T01:15:02Z",
+    "updated_at": "2026-12-14T01:20:28.384095Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC). "
+  },
+  {
+    "id": 41423,
+    "title": "What’s Happening in Space Policy December 13-19, 2026",
+    "authors": [
+      {
+        "name": "Marcia Smith",
+        "socials": null
+      }
+    ],
+    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/",
+    "image_url": "https://spacepolicyonline.com/wp-content/uploads/2025/11/Mike-Johnson-official-photo-200x300.jpg",
+    "news_site": "SpacePolicyOnline.com",
+    "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]",
+    "published_at": "2026-12-13T17:08:30Z",
+    "updated_at": "2026-12-13T17:20:18.773837Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]"
+  },
+  {
+    "id": 41422,
+    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg",
+    "news_site": "NASA",
+    "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.  Kazakhstan […]",
+    "published_at": "2026-12-13T16:59:26Z",
+    "updated_at": "2026-12-13T17:00:23.252085Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41421,
+    "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+    "authors": [
+      {
+        "name": "Ryan Weber",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+    "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244.jpg",
+    "news_site": "NASASpaceflight",
+    "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with…\nThe post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com.",
+    "published_at": "2026-12-13T13:23:52Z",
+    "updated_at": "2026-12-13T13:30:26.080562Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41420,
+    "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+    "authors": [
+      {
+        "name": "Houston Harwood",
+        "socials": null
+      }
+    ],
+    "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/Superheavy.png",
+    "news_site": "Spaceflight Now",
+    "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building. ",
+    "published_at": "2026-12-13T12:59:40Z",
+    "updated_at": "2026-12-13T13:00:46.601601Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building. "
+  },
+  {
     "id": 41419,
     "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
     "authors": [
@@ -154,406 +254,6 @@
     "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
     "published_at": "2026-12-11T19:22:28Z",
     "updated_at": "2026-12-11T19:30:11.392610Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41402,
-    "title": "Basic Object Motion",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
-    "published_at": "2026-12-11T17:05:34Z",
-    "updated_at": "2026-12-11T17:10:31.602523Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41403,
-    "title": "Motion of Free Falling Object",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
-    "published_at": "2026-12-11T17:04:57Z",
-    "updated_at": "2026-12-11T17:10:31.649785Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41404,
-    "title": "Free Fall without Air Resistance",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g is 9.8 […]",
-    "published_at": "2026-12-11T17:04:40Z",
-    "updated_at": "2026-12-11T17:10:31.683383Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41405,
-    "title": "Falling Object with Air Resistance",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational […]",
-    "published_at": "2026-12-11T17:04:24Z",
-    "updated_at": "2026-12-11T17:10:31.727588Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41406,
-    "title": "Aircraft Motion – Newton’s first law",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
-    "published_at": "2026-12-11T17:03:30Z",
-    "updated_at": "2026-12-11T17:10:31.763999Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41407,
-    "title": "Aircraft Translations",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
-    "published_at": "2026-12-11T17:03:11Z",
-    "updated_at": "2026-12-11T17:10:31.792612Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41408,
-    "title": "Airplane Parts and Function",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
-    "published_at": "2026-12-11T17:02:03Z",
-    "updated_at": "2026-12-11T17:10:31.829226Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41409,
-    "title": "Fuselage",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
-    "published_at": "2026-12-11T17:01:46Z",
-    "updated_at": "2026-12-11T17:10:31.901722Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41410,
-    "title": "Winglets",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/05/airplane-parts-winglets.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift. Induced drag […]",
-    "published_at": "2026-12-11T17:01:11Z",
-    "updated_at": "2026-12-11T17:10:31.935082Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41411,
-    "title": "Ailerons",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ailerons/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/05/ailerons.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ailerons Ailerons can be used to generate a rolling motion for an aircraft. Ailerons are small hinged sections on the outboard portion of a wing. Ailerons usually work in opposition: as the right aileron is deflected upward, the left is deflected downward, and vice versa. This slide shows what happens when the pilot […]",
-    "published_at": "2026-12-11T17:00:31Z",
-    "updated_at": "2026-12-11T17:10:31.963827Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41392,
-    "title": "What is Weight?",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-weight/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/what-is-weight.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS What is Weight? Weight Weight is the force generated by the gravitational attraction of the earth on the airplane. We are more familiar with weight than with the other forces acting on an airplane, because each of us have our own weight which we can measure every morning on the bathroom scale. We know when one […]",
-    "published_at": "2026-12-11T16:59:22Z",
-    "updated_at": "2026-12-11T17:00:11.312749Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41393,
-    "title": "What is Lift?",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/what-is-lift.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS What is Lift? Lift is the force that directly opposes the weight of an airplane and holds the airplane in the air. Lift is generated by every part of the airplane, but most of the lift on a normal airliner is generated by the wings. Lift is a mechanical aerodynamic force produced by the motion of the airplane through […]",
-    "published_at": "2026-12-11T16:59:08Z",
-    "updated_at": "2026-12-11T17:00:11.343164Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41394,
-    "title": "What is Drag?",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-drag/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/what-is-drag.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Drag Drag is the aerodynamic force that opposes an aircraft’s motion through the air. Drag is generated by every part of the airplane (even the engines!). How is drag generated? Drag is a mechanical force. It is generated by the interaction and contact of a solid body with a fluid (liquid or gas). It is not generated […]",
-    "published_at": "2026-12-11T16:58:52Z",
-    "updated_at": "2026-12-11T17:00:11.395074Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41395,
-    "title": "What is Thrust",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-thrust/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/what-is-thrust.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Thrust Thrust is the force which moves an aircraft through the air. Thrust is used to overcome the drag of an airplane, and to overcome the weight of a rocket. Thrust is generated by the engines of the aircraft through some kind of propulsion system. Thrust is a mechanical force, so […]",
-    "published_at": "2026-12-11T16:58:36Z",
-    "updated_at": "2026-12-11T17:00:11.437870Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41396,
-    "title": "Lift to Drag Ratio",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-to-drag-ratio/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/lift-to-drag-ratio.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Lift to Drag Four Forces There are four forces that act on an aircraft in flight: lift, weight, thrust, and drag. Forces are vector quantities having both a magnitude and a direction. The motion of the aircraft through the air depends on the relative magnitude and direction of the various forces. The weight of an airplane is determined […]",
-    "published_at": "2026-12-11T16:58:19Z",
-    "updated_at": "2026-12-11T17:00:11.474866Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41397,
-    "title": "Trimmed Aircraft",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/trim.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Trimmed Aircraft Lift As described on the forces slide, the aircraft lift is the sum of the lift of all of the parts of the airplane and acts through the aircraft center of pressure. Each part of the aircraft has its own lift component and its own center of pressure. The major part of the lift comes from […]",
-    "published_at": "2026-12-11T16:57:12Z",
-    "updated_at": "2026-12-11T17:00:11.508917Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41398,
-    "title": "Momentum Effects",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/momentum-effects/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/momntm.jpg",
-    "news_site": "NASA",
-    "summary": "Momentum Effects Lift Lift is created by deflecting a flow of air, and drag is generated on a body in a wide variety of ways. From Newton’s second law of motion, the aerodynamic force F on the body is directly related to the change in momentum of the fluid with time t. The fluid momentum is equal to the mass m times the velocity V of the fluid. \\[\\LARGE F […]",
-    "published_at": "2026-12-11T16:56:57Z",
-    "updated_at": "2026-12-11T17:00:11.531026Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41399,
-    "title": "Thrust Equation",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-equation/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/01/thrsteq.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Thrust Equation Thrust Thrust is the force which moves an aircraft through the air. Thrust is used to overcome the drag of an airplane, and to overcome the weight of a rocket. Thrust is generated by the engines of the aircraft through some kind of propulsion system. How is Thrust Generated? Thrust is a mechanical force which is generated through […]",
-    "published_at": "2026-12-11T16:56:12Z",
-    "updated_at": "2026-12-11T17:00:11.572232Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41400,
-    "title": "Determining Aircraft Weight",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/determining-aircraft-weight/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/02/weight2.jpg",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Determining Aircraft Weight Weight Weight is the force generated by the gravitational attraction of the earth on the airplane. Each part of the aircraft has a unique weight and mass, and for some problems it is important to know the distribution. But for total aircraft maneuvering, we only need to be concerned with the total weight […]",
-    "published_at": "2026-12-11T16:55:56Z",
-    "updated_at": "2026-12-11T17:00:11.609029Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41401,
-    "title": "Aircraft Center of Gravity",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-center-of-gravity/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/02/aircraft-center-of-gravity.png",
-    "news_site": "NASA",
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Center of Gravity Aerodynamic Control Surfaces An airplane in flight can be maneuvered by the pilot using the aerodynamic control surfaces; the elevator, rudder, or ailerons. As the control surfaces change the amount of force that each surface generates, the aircraft rotates about a point called the center of gravity. The center of gravity is the average location of the weight of […]",
-    "published_at": "2026-12-11T16:55:29Z",
-    "updated_at": "2026-12-11T17:00:11.637838Z",
     "featured": false,
     "launches": [],
     "events": [],
@@ -954,6 +654,306 @@
     "summary": "BEGINNER’S GUIDE TO AERONAUTICS Stabilator Interactive Simulator Stabilator At the rear of the fuselage of most aircraft one finds a horizontal stabilizer and an elevator to provide stability and control of the up-and-down, or pitching, motion of the aircraft nose. On many fighter planes, in order to meet their high maneuvering requirements, the stabilizer and elevator are combined into one large moving […]",
     "published_at": "2026-12-11T16:34:54Z",
     "updated_at": "2026-12-11T16:40:10.296069Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41362,
+    "title": "Jet Engine Interactive Simulator",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/jet-engine-interactive/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2013/06/engine_large-1.jpg",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Jet Engine Interactive Simulator With this simulation you can investigate how a jet (or turbine) engine produces thrust by interactively changing the values of different engine parameters. General Instructions This program is designed to be interactive, so you have to work with the program. There are several different types of widgets that you use […]",
+    "published_at": "2026-12-11T16:29:29Z",
+    "updated_at": "2026-12-11T16:30:11.597831Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41363,
+    "title": "Wind Tunnel Wing Test Interactive",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-wing-test-interactive/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/jet-engine-interactive-simulator.png",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Wing Test Interactive With this simulation you can investigate the design of a wind tunnel model by changing the geometry of a representative wing model. General Instructions This program is designed to be interactive, so you have to work with the program. There are a variety of choices which […]",
+    "published_at": "2026-12-11T16:27:33Z",
+    "updated_at": "2026-12-11T16:30:11.626412Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41364,
+    "title": "Propeller Propulsion",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-propulsion/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2023/03/329442main_E55-2078_full.jpg",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Propeller Propulsion Figure 1 showcases the use of propellers on the P-51 Mustang, a World War II-era fighter-bomber that gained a reputation as an incredibly effective aircraft in combat. An internal combustion engine powers the propeller that moves the Mustang through the air, although later aircraft would use jet engines to […]",
+    "published_at": "2026-12-11T16:24:53Z",
+    "updated_at": "2026-12-11T16:30:11.655998Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41365,
+    "title": "General Thrust Equation",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gen-thrust-equation/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2025/08/bga-general-thrust-equation.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS General Thrust Equation How is Thrust Generated? Thrust is a mechanical force which is generated through the reaction of accelerating a mass of gas, as explained by Newton’s third law of motion. A gas or working fluid is accelerated to the rear and the engine and rocket are accelerated in the opposite direction. To accelerate the gas, we need […]",
+    "published_at": "2026-12-11T16:24:02Z",
+    "updated_at": "2026-12-11T16:30:11.701578Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41366,
+    "title": "Turbofan Thrust",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-thrust/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/turbfan-600x453-1.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbofan Thrust A turbofan engine is the most modern variation of the basic gas turbine engine. As with other gas turbines, there is a core engine, whose parts and operation are discussed on a separate page. In the turbofan engine, the core engine is surrounded by a fan in the front […]",
+    "published_at": "2026-12-11T16:23:25Z",
+    "updated_at": "2026-12-11T16:30:11.750389Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41367,
+    "title": "Turboprop Thrust",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turboprop-thrust/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/turboprob-600x452-1.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turboprop Thrust There are two main parts to a turboprop propulsion system, the core engine and the propeller. The core is very similar to a basic turbojet having a compressor, burner, and turbine. However, at the exit of the main turbine the hot exhaust gas is passed through an additional turbine, […]",
+    "published_at": "2026-12-11T16:23:10Z",
+    "updated_at": "2026-12-11T16:30:11.788665Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41368,
+    "title": "Types of Gas Turbines",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/types-of-gas-turbines/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/turbine-types-e1751399394700-600x380-1.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Types of Gas Turbines To move an airplane through the air, we have to use some kind of propulsion system to generate thrust. The most widely used form of propulsion system for modern aircraft is the gas turbine engine. Turbine engines come in a variety of forms. Engine Types This page […]",
+    "published_at": "2026-12-11T16:21:42Z",
+    "updated_at": "2026-12-11T16:30:11.814869Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41369,
+    "title": "Turbojet Engine",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbojet-engine/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/turbojet-engine-flow.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbojet Engine Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and simplest type of gas turbine is the turbojet. How does a turbojet work? Engine Parts On this page we show a computer animation of a turbojet engine. The […]",
+    "published_at": "2026-12-11T16:21:27Z",
+    "updated_at": "2026-12-11T16:30:11.863001Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41370,
+    "title": "Afterburning Turbojet Engine",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/afterburning-turbojet-engine/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/turbojet-engine-flow.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Afterburning Turbojet Engine To move an airplane through the air, thrust is generated by some kind of propulsion system. Most modern fighter aircraft employ an afterburner on either a low bypass turbofan or a turbojet. On this page we will discuss some of the fundamentals of an afterburning turbojet. Engine Parts […]",
+    "published_at": "2026-12-11T16:21:12Z",
+    "updated_at": "2026-12-11T16:30:11.893543Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41371,
+    "title": "Turbofan Engine",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-engine/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/turbofan-engine-flow.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbofan Engine To move an airplane through the air, thrust is generated by some kind of propulsion system. Most modern airliners use turbofan engines because of their high thrust and good fuel efficiency. On this page, we will discuss some of the fundamentals of turbofan engines. Engine Parts A turbofan engine […]",
+    "published_at": "2026-12-11T16:20:55Z",
+    "updated_at": "2026-12-11T16:30:11.975548Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41352,
+    "title": "Compressors",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/compressors/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/compressor-600x452-1.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Compressors Most modern passenger and military aircraft are powered by gas turbine engines, also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All turbine engines have a compressor to increase the pressure of the incoming air before it […]",
+    "published_at": "2026-12-11T16:20:08Z",
+    "updated_at": "2026-12-11T16:20:17.750184Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41353,
+    "title": "Axial Compressors",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/axial-compressors/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/caxial-600x450-1.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Axial Compressors There are two main types of compressors used in modern jet engines; axial compressors, which are discussed on this page, and centrifugal compressors which are discussed on another page. In the axial compressor, the air flows parallel to the axis of rotation. The compressor is composed of several rows […]",
+    "published_at": "2026-12-11T16:19:51Z",
+    "updated_at": "2026-12-11T16:20:17.778313Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41354,
+    "title": "Centrifugal Compressors",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/centrifugal-compressors/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/centrifugalcompressor-600x450-1.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Centrifugal Compressors Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of jet engines, but all jet engines have some parts in common. All jet engines have a compressor to increase the pressure of the incoming air […]",
+    "published_at": "2026-12-11T16:19:34Z",
+    "updated_at": "2026-12-11T16:20:17.854925Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41355,
+    "title": "Power Turbines",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/power-turbines/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/powerturbine-600x451-1-e1784321579900.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Power Turbines Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. There are several different types of gas turbine engines, but all turbine engines have some parts in common. All gas turbine engines have a power turbine located downstream of the burner […]",
+    "published_at": "2026-12-11T16:19:09Z",
+    "updated_at": "2026-12-11T16:20:17.901524Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41356,
+    "title": "Gas Turbine Schematic and Station Numbers",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gas-turbine-schematic/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/turbdraw.gif",
+    "news_site": "NASA",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Gas Turbine Schematic and Station Numbers Schematics Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. Jet engines come in a variety of shapes and sizes but all jet engines have certain parts in common. Jet engines are complicated pieces of machinery with many moving parts. To help […]",
+    "published_at": "2026-12-11T16:18:32Z",
+    "updated_at": "2026-12-11T16:20:17.940661Z",
     "featured": false,
     "launches": [],
     "events": [],
