@@ -1,6 +1,6 @@
 {
-  "count": 11,
-  "last_updated": "2026-12-14T23:44:47.929169Z",
+  "count": 12,
+  "last_updated": "2026-12-15T17:21:40.782382Z",
   "source": "The Space Devs API (Enhanced)",
   "filter_criteria": "status.name == \"Go\"",
   "data_includes": [
@@ -10,7 +10,7 @@
     "Rocket manufacturer details & statistics",
     "Launch site details",
     "Media URLs",
-    "Empty AI summaries (11 failed/unavailable)"
+    "Empty AI summaries (12 failed/unavailable)"
   ],
   "launches": [
     {
@@ -374,6 +374,47 @@
       "ai_summary": ""
     },
     {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "status": "Go",
+      "net": "2026-12-23T09:44:25Z",
+      "window_start": "2026-12-23T09:44:25Z",
+      "window_end": "2026-12-23T09:44:25Z",
+      "lsp_name": "Avio S.p.A",
+      "lsp_description": "Avio S.p.A. is an Italian company operating in the aerospace sector with its head office in Colleferro near Rome, Italy. Founded in 1908, it is present in Italy and abroad with different commercial offices and 10 production sites.",
+      "lsp_type": "Commercial",
+      "lsp_country": "ITA",
+      "lsp_logo": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/avio2520s.p.a_logo_20221130103121.png",
+      "mission_name": "IRIDE 1",
+      "mission_description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+      "mission_type": "Earth Science",
+      "orbit": "Low Earth Orbit",
+      "launch_site": "Ariane Launch Area 1 (ELV), Guiana Space Centre, French Guiana",
+      "pad": "Ariane Launch Area 1 (ELV)",
+      "location": "Guiana Space Centre, French Guiana",
+      "rocket": "Vega-C",
+      "rocket_config_description": "Vega-C is a single-body rocket nearly 35 m high with that weighs 210 tonnes on the launch pad. As with Vega, its main elements are three solid-propellant stages, an upper stage powered by a reignitable liquid-propellant engine and a payload fairing. Vega-C's P120C first stage replaces Vega’s smaller P80 to provide a significant increase in thrust at liftoff. It is also used as boosters (2 or 4) for the Ariane 6 rocket.",
+      "rocket_config_family": "Vega",
+      "rocket_config_full_name": "Vega-C",
+      "rocket_config_total_launch_count": 8,
+      "rocket_config_successful_launches": 7,
+      "rocket_config_failed_launches": 1,
+      "rocket_config_pending_launches": 22,
+      "rocket_manufacturer_name": "Avio S.p.A",
+      "rocket_manufacturer_type": "Commercial",
+      "rocket_manufacturer_description": "Avio S.p.A. is an Italian company operating in the aerospace sector with its head office in Colleferro near Rome, Italy. Founded in 1908, it is present in Italy and abroad with different commercial offices and 10 production sites.",
+      "rocket_manufacturer_total_launch_count": 2,
+      "rocket_manufacturer_successful_launches": 2,
+      "rocket_manufacturer_failed_launches": 0,
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg",
+      "infographic": null,
+      "url": "https://ll.thespacedevs.com/2.0.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+      "webcast_live": false,
+      "probability": null,
+      "video_urls": [],
+      "ai_summary": ""
+    },
+    {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
       "name": "H3-30 | IGS Optical Diversification 1",
       "status": "Go",
@@ -501,7 +542,7 @@
   "ai_enhancement": "AI-powered summaries using facebook/bart-large-cnn (with robust error handling)",
   "ai_summary_stats": {
     "successful_summaries": 0,
-    "empty_summaries": 11,
-    "total_launches": 11
+    "empty_summaries": 12,
+    "total_launches": 12
   }
 }
