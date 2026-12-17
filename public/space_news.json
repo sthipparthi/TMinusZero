@@ -1,5 +1,85 @@
 [
   {
+    "id": 41473,
+    "title": "Northern Coalsack Nebula",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+    "news_site": "NASA",
+    "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
+    "published_at": "2026-12-17T17:13:58Z",
+    "updated_at": "2026-12-17T17:20:17.507367Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41472,
+    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png",
+    "news_site": "NASA",
+    "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
+    "published_at": "2026-12-17T16:52:46Z",
+    "updated_at": "2026-12-17T17:00:34.066169Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41471,
+    "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+    "authors": [
+      {
+        "name": "Spirit Electronics",
+        "socials": null
+      }
+    ],
+    "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+    "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/spirit-electronics-square.png?fit=1024%2C1024&ssl=1",
+    "news_site": "SpaceNews",
+    "summary": "\nPHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […]\nThe post Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem appeared first on SpaceNews.",
+    "published_at": "2026-12-17T16:00:00Z",
+    "updated_at": "2026-12-17T16:10:33.042238Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41470,
+    "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+    "authors": [
+      {
+        "name": "Moog Inc.",
+        "socials": null
+      }
+    ],
+    "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+    "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/03/moog-square.png?fit=1024%2C1024&ssl=1",
+    "news_site": "SpaceNews",
+    "summary": "\nEast Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […]\nThe post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission appeared first on SpaceNews.",
+    "published_at": "2026-12-17T15:52:56Z",
+    "updated_at": "2026-12-17T16:00:45.551891Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
     "id": 41469,
     "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
     "authors": [
@@ -928,91 +1008,6 @@
     "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
     "published_at": "2026-12-14T05:01:00Z",
     "updated_at": "2026-12-14T10:26:26.729999Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41425,
-    "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-    "authors": [
-      {
-        "name": "Houston Harwood",
-        "socials": null
-      }
-    ],
-    "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg",
-    "news_site": "Spaceflight Now",
-    "summary": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-    "published_at": "2026-12-14T03:15:41Z",
-    "updated_at": "2026-12-14T10:27:12.325213Z",
-    "featured": false,
-    "launches": [
-      {
-        "launch_id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
-        "provider": "Launch Library 2"
-      }
-    ],
-    "events": [],
-    "detailed_news": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge."
-  },
-  {
-    "id": 41424,
-    "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
-    "authors": [
-      {
-        "name": "Will Robinson-Smith",
-        "socials": null
-      }
-    ],
-    "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Vertical.jpg",
-    "news_site": "Spaceflight Now",
-    "summary": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC). ",
-    "published_at": "2026-12-14T01:15:02Z",
-    "updated_at": "2026-12-14T01:20:28.384095Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC). "
-  },
-  {
-    "id": 41423,
-    "title": "What’s Happening in Space Policy December 13-19, 2026",
-    "authors": [
-      {
-        "name": "Marcia Smith",
-        "socials": null
-      }
-    ],
-    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-13-19-2026/",
-    "image_url": "https://spacepolicyonline.com/wp-content/uploads/2025/11/Mike-Johnson-official-photo-200x300.jpg",
-    "news_site": "SpacePolicyOnline.com",
-    "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]",
-    "published_at": "2026-12-13T17:08:30Z",
-    "updated_at": "2026-12-13T17:20:18.773837Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": "Here is SpacePolicyOnline.com’s list of space policy events for the week of December 13-19, 2026 and any insight we can offer about them. The House and Senate are in session […]"
-  },
-  {
-    "id": 41422,
-    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg",
-    "news_site": "NASA",
-    "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.  Kazakhstan […]",
-    "published_at": "2026-12-13T16:59:26Z",
-    "updated_at": "2026-12-13T17:00:23.252085Z",
     "featured": false,
     "launches": [],
     "events": [],
