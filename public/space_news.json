@@ -1,23 +1,103 @@
 [
   {
-    "id": 41476,
-    "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+    "id": 41482,
+    "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
     "authors": [
       {
-        "name": "Eleanor Day",
+        "name": "Houston Harwood",
         "socials": null
       }
     ],
-    "url": "https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/",
-    "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327.jpeg",
-    "news_site": "NASASpaceflight",
-    "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…\nThe post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com.",
-    "published_at": "2026-12-17T19:47:35Z",
-    "updated_at": "2026-12-17T19:50:20.697816Z",
+    "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
+    "news_site": "Spaceflight Now",
+    "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas. ",
+    "published_at": "2026-12-18T02:17:01Z",
+    "updated_at": "2026-12-18T02:20:35.429892Z",
     "featured": false,
     "launches": [],
     "events": [],
-    "detailed_news": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…\nThe post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com."
+    "detailed_news": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas. "
+  },
+  {
+    "id": 41481,
+    "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg",
+    "news_site": "NASA",
+    "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
+    "published_at": "2026-12-17T23:11:51Z",
+    "updated_at": "2026-12-17T23:20:15.872810Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]"
+  },
+  {
+    "id": 41480,
+    "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+    "authors": [
+      {
+        "name": "Will Robinson-Smith",
+        "socials": null
+      }
+    ],
+    "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+    "news_site": "Spaceflight Now",
+    "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036 UTC). ",
+    "published_at": "2026-12-17T22:42:01Z",
+    "updated_at": "2026-12-17T22:52:41.365375Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036 UTC). "
+  },
+  {
+    "id": 41478,
+    "title": "Ariane 6 to launch MetOp-SGB1 weather satellite",
+    "authors": [
+      {
+        "name": "William Graham",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+    "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d.jpg",
+    "news_site": "NASASpaceflight",
+    "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket will launch EUMETSAT’s MetOp-SGB1…\nThe post Ariane 6 to launch MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com.",
+    "published_at": "2026-12-17T22:29:45Z",
+    "updated_at": "2026-12-17T22:30:15.604621Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket will launch EUMETSAT’s MetOp-SGB1…\nThe post Ariane 6 to launch MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com."
+  },
+  {
+    "id": 41479,
+    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg",
+    "news_site": "NASA",
+    "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
+    "published_at": "2026-12-17T22:05:52Z",
+    "updated_at": "2026-12-17T22:40:11.139724Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
   },
   {
     "id": 41477,
@@ -34,6 +114,26 @@
     "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…\nThe post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com.",
     "published_at": "2026-12-17T19:47:35Z",
     "updated_at": "2026-12-17T20:00:24.234937Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…\nThe post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com."
+  },
+  {
+    "id": 41476,
+    "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
+    "authors": [
+      {
+        "name": "Eleanor Day",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/",
+    "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327.jpeg",
+    "news_site": "NASASpaceflight",
+    "summary": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…\nThe post Terran R hits major testing and Florida pad milestones ahead of 2027 debut appeared first on NASASpaceFlight.com.",
+    "published_at": "2026-12-17T19:47:35Z",
+    "updated_at": "2026-12-17T19:50:20.697816Z",
     "featured": false,
     "launches": [],
     "events": [],
@@ -907,110 +1007,5 @@
     "launches": [],
     "events": [],
     "detailed_news": "\"The booster is meant to land with tiny residuals.\""
-  },
-  {
-    "id": 41434,
-    "title": "Two of NASA’s next three private astronaut missions have no ride to space",
-    "authors": [
-      {
-        "name": "Eric Berger",
-        "socials": null
-      }
-    ],
-    "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k.jpg",
-    "news_site": "Arstechnica",
-    "summary": "Only Vast Space has secured transportation for its mission to the ISS.",
-    "published_at": "2026-12-14T20:12:41Z",
-    "updated_at": "2026-12-14T20:20:07.205445Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": "Only Vast Space has secured transportation for its mission to the ISS."
-  },
-  {
-    "id": 41433,
-    "title": "Cyclones Spinning in Opposite Directions",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
-    "news_site": "NASA",
-    "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
-    "published_at": "2026-12-14T19:08:48Z",
-    "updated_at": "2026-12-14T19:10:21.461992Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41432,
-    "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-    "authors": [
-      {
-        "name": "Eric Berger",
-        "socials": null
-      }
-    ],
-    "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580.jpg",
-    "news_site": "Arstechnica",
-    "summary": "\"We look forward to working with NASA.\"",
-    "published_at": "2026-12-14T14:59:03Z",
-    "updated_at": "2026-12-14T15:00:09.097195Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": "\"We look forward to working with NASA.\""
-  },
-  {
-    "id": 41431,
-    "title": "NASA Data to Discovery Challenge",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg",
-    "news_site": "NASA",
-    "summary": "The NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-    "published_at": "2026-12-14T14:44:48Z",
-    "updated_at": "2026-12-14T14:50:10.886930Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41430,
-    "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
-    "authors": [
-      {
-        "name": "ESA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
-    "image_url": "https://media.esa.int/global/public/common/image/2026/12/403107/image-thumb__403107__fit_large/mercury-y-sample.0ddde972.webp",
-    "news_site": "ESA",
-    "summary": "From the ESA Blogs.",
-    "published_at": "2026-12-14T14:00:00Z",
-    "updated_at": "2026-12-14T14:29:03.329699Z",
-    "featured": false,
-    "launches": [
-      {
-        "launch_id": "e81bd43b-6359-4436-911f-01888c3369ef",
-        "provider": "Launch Library 2"
-      }
-    ],
-    "events": [],
-    "detailed_news": ""
   }
 ]
