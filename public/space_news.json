@@ -1,5 +1,325 @@
 [
   {
+    "id": 41502,
+    "title": "EIC: Earth Science Technology Office",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png",
+    "news_site": "NASA",
+    "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
+    "published_at": "2026-12-18T16:00:00Z",
+    "updated_at": "2026-12-18T16:50:17.289811Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41500,
+    "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
+    "news_site": "NASA",
+    "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.  The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
+    "published_at": "2026-12-18T15:42:24Z",
+    "updated_at": "2026-12-18T15:50:05.790739Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41492,
+    "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png",
+    "news_site": "NASA",
+    "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+    "published_at": "2026-12-18T15:27:54Z",
+    "updated_at": "2026-12-18T15:30:15.632445Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41493,
+    "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png",
+    "news_site": "NASA",
+    "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
+    "published_at": "2026-12-18T15:26:35Z",
+    "updated_at": "2026-12-18T15:30:15.668594Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41494,
+    "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png",
+    "news_site": "NASA",
+    "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
+    "published_at": "2026-12-18T15:23:15Z",
+    "updated_at": "2026-12-18T15:30:15.701542Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41495,
+    "title": "LEAP: Legged Exploration Across the Plume",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png",
+    "news_site": "NASA",
+    "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
+    "published_at": "2026-12-18T15:22:51Z",
+    "updated_at": "2026-12-18T15:30:15.728922Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41496,
+    "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png",
+    "news_site": "NASA",
+    "summary": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ communication occurs. […]",
+    "published_at": "2026-12-18T15:22:33Z",
+    "updated_at": "2026-12-18T15:30:15.756185Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41497,
+    "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png",
+    "news_site": "NASA",
+    "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]",
+    "published_at": "2026-12-18T15:22:12Z",
+    "updated_at": "2026-12-18T15:30:15.789392Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41498,
+    "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg",
+    "news_site": "NASA",
+    "summary": "John MatherNASA Goddard Space Flight Center  The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]",
+    "published_at": "2026-12-18T15:21:17Z",
+    "updated_at": "2026-12-18T15:30:15.821524Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41499,
+    "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-phase-2-labine.png",
+    "news_site": "NASA",
+    "summary": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For largevolume mission cases, welded […]",
+    "published_at": "2026-12-18T15:20:37Z",
+    "updated_at": "2026-12-18T15:30:15.840988Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41489,
+    "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-hinshaw.png",
+    "news_site": "NASA",
+    "summary": "Robert Hinshaw NASA Ames Research Center  MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to cellular degeneration akin to accelerated aging due in large part to radiation-induced […]",
+    "published_at": "2026-12-18T15:19:55Z",
+    "updated_at": "2026-12-18T15:20:16.435392Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41490,
+    "title": "Exploring Venus with Electrolysis (EVE)",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/eve-niac-2026-ph2.png",
+    "news_site": "NASA",
+    "summary": "Michael HechtPlanetary Science Institute In Phase I studies of Exploring Venus with Electrolysis (EVE), we demonstrated the viability of using solid oxide electrolysis (SOE) to replenish buoyant gases in a Venus balloon as they leak from pinholes in the balloon envelope, and reversal of that process to provide nightside power with a solid oxide fuel […]",
+    "published_at": "2026-12-18T15:17:31Z",
+    "updated_at": "2026-12-18T15:20:16.480286Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41491,
+    "title": "A Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI)",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carpenter.png",
+    "news_site": "NASA",
+    "summary": "Kenneth CarpenterNASA Goddard Space Flight Center The Artemis-enabled Stellar Imager (AeSI) represents a transformative opportunity to advance astrophysical imaging through the unique advantages of a lunar-based UV/optical interferometer. Building on the findings of our NIAC Phase I study, this proposal seeks to address key technical and scientific challenges required to realize AeSI and refine the […]",
+    "published_at": "2026-12-18T15:16:46Z",
+    "updated_at": "2026-12-18T15:20:16.595856Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41488,
+    "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg",
+    "news_site": "NASA",
+    "summary": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Population III stars” is […]",
+    "published_at": "2026-12-18T13:00:00Z",
+    "updated_at": "2026-12-18T13:40:15.567514Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41501,
+    "title": "Evidence stacks up: Webb details some of first stars to form",
+    "authors": [
+      {
+        "name": "ESA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+    "image_url": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp",
+    "news_site": "ESA",
+    "summary": "From the ESA Blogs.",
+    "published_at": "2026-12-18T13:00:00Z",
+    "updated_at": "2026-12-18T16:01:19.182118Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41487,
+    "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+    "authors": [
+      {
+        "name": "Eric Berger",
+        "socials": null
+      }
+    ],
+    "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large.jpg",
+    "news_site": "Arstechnica",
+    "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
+    "published_at": "2026-12-18T12:00:01Z",
+    "updated_at": "2026-12-18T12:20:23.362139Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "\"Could there be a spot that could do that without putting the population at risk?\""
+  },
+  {
     "id": 41486,
     "title": "Perseverance Update: The Martian Graffiti Artist",
     "authors": [
@@ -646,365 +966,6 @@
     "updated_at": "2026-12-16T06:10:13.841937Z",
     "featured": false,
     "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41453,
-    "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png",
-    "news_site": "NASA",
-    "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: […]",
-    "published_at": "2026-12-16T05:05:00Z",
-    "updated_at": "2026-12-16T07:02:15.726935Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41452,
-    "title": "Aqua Satellite Eyes Punjab Fires",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg",
-    "news_site": "NASA",
-    "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-    "published_at": "2026-12-16T05:01:00Z",
-    "updated_at": "2026-12-16T07:01:39.535763Z",
-    "featured": false,
-    "launches": [
-      {
-        "launch_id": "c70dd943-2b43-416d-9b5e-99543b05cd08",
-        "provider": "Launch Library 2"
-      }
-    ],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41451,
-    "title": "ESA Makes “Historic Decision” For Future Spaceflight",
-    "authors": [
-      {
-        "name": "Marcia Smith",
-        "socials": null
-      }
-    ],
-    "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
-    "image_url": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg",
-    "news_site": "SpacePolicyOnline.com",
-    "summary": "In a “historic decision,” the European Space Agency’s 23 Member States agreed today to develop their own capability to put astronauts in space and pursue other human and robotic spaceflight […]",
-    "published_at": "2026-12-16T00:57:43Z",
-    "updated_at": "2026-12-16T01:00:43.285764Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41450,
-    "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-    "authors": [
-      {
-        "name": "Will Robinson-Smith",
-        "socials": null
-      }
-    ],
-    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
-    "news_site": "Spaceflight Now",
-    "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC).",
-    "published_at": "2026-12-16T00:39:49Z",
-    "updated_at": "2026-12-16T07:01:46.954676Z",
-    "featured": false,
-    "launches": [
-      {
-        "launch_id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-        "provider": "Launch Library 2"
-      }
-    ],
-    "events": [],
-    "detailed_news": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC)."
-  },
-  {
-    "id": 41449,
-    "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg",
-    "news_site": "NASA",
-    "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.   The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
-    "published_at": "2026-12-16T00:30:35Z",
-    "updated_at": "2026-12-16T00:40:10.926535Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41448,
-    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg",
-    "news_site": "NASA",
-    "summary": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. Port relocation coverage will stream live beginning at 6 a.m. EST through a variety of platforms. Learn where to watch online: https://www.nasa.gov/live NASA […]",
-    "published_at": "2026-12-15T18:21:41Z",
-    "updated_at": "2026-12-16T07:01:57.254130Z",
-    "featured": false,
-    "launches": [
-      {
-        "launch_id": "18441371-8b2e-457c-afb5-1ec1b11ab630",
-        "provider": "Launch Library 2"
-      }
-    ],
-    "events": [
-      {
-        "event_id": 1582,
-        "provider": "Launch Library 2"
-      }
-    ],
-    "detailed_news": ""
-  },
-  {
-    "id": 41447,
-    "title": "Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028",
-    "authors": [
-      {
-        "name": "European Spaceflight",
-        "socials": null
-      }
-    ],
-    "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/",
-    "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Europes-Bid-for-Independent-Human-Spaceflight-Faces-Its-Real-Test-in-2028.webp",
-    "news_site": "European Spaceflight",
-    "summary": "The European Space Agency has secured support from its Member States to begin preparatory work on the development of a sovereign European crew transportation capability. However, whether that political commitment will be matched by the financial commitment needed to realise the ambition remains to be seen. Meeting in Rome on 15 December, ministers adopted the […]\nThe post Europe’s Bid for Independent Human Spaceflight Faces Its Real Test in 2028 appeared first on European Spaceflight.",
-    "published_at": "2026-12-15T18:06:07Z",
-    "updated_at": "2026-12-15T18:10:14.972947Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41446,
-    "title": "Great Egret at NASA Kennedy",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
-    "news_site": "NASA",
-    "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
-    "published_at": "2026-12-15T16:32:13Z",
-    "updated_at": "2026-12-15T16:40:12.179676Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41466,
-    "title": "ESA Member States make historic decision for Europe’s future in space exploration",
-    "authors": [
-      {
-        "name": "ESA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
-    "image_url": "https://media.esa.int/global/public/common/image/2026/12/403126/image-thumb__403126__fit_large/103171.f1d359a6.webp",
-    "news_site": "ESA",
-    "summary": "From the ESA Blogs.",
-    "published_at": "2026-12-15T16:00:00Z",
-    "updated_at": "2026-12-17T00:10:22.176956Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41445,
-    "title": "Protected: The Space Industry’s Next Giant Leap Starts at Purdue",
-    "authors": [
-      {
-        "name": "SpaceNews Brand Studio",
-        "socials": null
-      }
-    ],
-    "url": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
-    "image_url": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/PodcastEp107-AstronautPanel-16x9-Hero.jpg?fit=1024%2C576&ssl=1",
-    "news_site": "SpaceNews",
-    "summary": "\nThere is no excerpt because this is a protected post.\nThe post Protected: The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
-    "published_at": "2026-12-15T15:36:14Z",
-    "updated_at": "2026-12-15T15:40:34.561240Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41443,
-    "title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
-    "authors": [
-      {
-        "name": "Eric Berger",
-        "socials": null
-      }
-    ],
-    "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1753423348.jpg",
-    "news_site": "Arstechnica",
-    "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
-    "published_at": "2026-12-15T14:55:42Z",
-    "updated_at": "2026-12-15T15:00:09.783784Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": "Despite a glut of satellites, no one is ready to step in for SpaceX."
-  },
-  {
-    "id": 41444,
-    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
-    "news_site": "NASA",
-    "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
-    "published_at": "2026-12-15T14:49:30Z",
-    "updated_at": "2026-12-15T15:40:12.280962Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41442,
-    "title": "Hubble Reveals the Darker Side of Star Formation",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg",
-    "news_site": "NASA",
-    "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
-    "published_at": "2026-12-15T13:25:33Z",
-    "updated_at": "2026-12-15T14:18:27.851276Z",
-    "featured": false,
-    "launches": [
-      {
-        "launch_id": "9d2a03ff-1fb2-4519-bcdb-ba9f84e61d3d",
-        "provider": "Launch Library 2"
-      }
-    ],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41441,
-    "title": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
-    "authors": [
-      {
-        "name": "European Spaceflight",
-        "socials": null
-      }
-    ],
-    "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/",
-    "image_url": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp",
-    "news_site": "European Spaceflight",
-    "summary": "The Japan Aerospace Exploration Agency (JAXA) has revealed that it is working with its French and German counterparts to push back the inaugural flight test of the Callisto reusable rocket demonstrator to the second quarter of 2028. In a 26 November presentation to Japan’s Space Development and Utilisation Subcommittee, JAXA revealed that additional development work […]\r\nThe post Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028 appeared first on European Spaceflight.",
-    "published_at": "2026-12-15T06:00:49Z",
-    "updated_at": "2026-12-15T07:01:52.788214Z",
-    "featured": false,
-    "launches": [
-      {
-        "launch_id": "241e01b2-c9ff-4185-ad78-f48d441ff919",
-        "provider": "Launch Library 2"
-      }
-    ],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41440,
-    "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg",
-    "news_site": "NASA",
-    "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]",
-    "published_at": "2026-12-15T05:05:00Z",
-    "updated_at": "2026-12-15T05:50:10.212329Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41439,
-    "title": "Many Shades of Lake Magadi",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
-    "news_site": "NASA",
-    "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
-    "published_at": "2026-12-15T05:01:00Z",
-    "updated_at": "2026-12-15T07:02:46.808946Z",
-    "featured": false,
-    "launches": [
-      {
-        "launch_id": "f9b109c7-494a-4dd4-a4ef-daca7ddeb763",
-        "provider": "Launch Library 2"
-      },
-      {
-        "launch_id": "f8a96988-9ba4-4480-84c4-496492e67e23",
-        "provider": "Launch Library 2"
-      }
-    ],
     "events": [],
     "detailed_news": ""
   }
