@@ -1,5 +1,65 @@
 [
   {
+    "id": 41558,
+    "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+    "authors": [
+      {
+        "name": "William Harwood",
+        "socials": null
+      }
+    ],
+    "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
+    "news_site": "Spaceflight Now",
+    "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement. ",
+    "published_at": "2026-12-24T01:34:58Z",
+    "updated_at": "2026-12-24T01:40:33.314113Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement. "
+  },
+  {
+    "id": 41557,
+    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG",
+    "news_site": "NASA",
+    "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+    "published_at": "2026-12-23T22:42:08Z",
+    "updated_at": "2026-12-23T23:40:11.830318Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
+    "id": 41556,
+    "title": "Humanity now has its first Fully Recoverable Rocket",
+    "authors": [
+      {
+        "name": "Ryan Weber",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+    "image_url": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-23-22-33-47-937.jpg",
+    "news_site": "NASASpaceflight",
+    "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class…\nThe post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com.",
+    "published_at": "2026-12-23T22:36:15Z",
+    "updated_at": "2026-12-23T22:40:15.520601Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "SpaceX has done something no one else has: brought back all stages of an orbital-class…\nThe post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com."
+  },
+  {
     "id": 41555,
     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
     "authors": [
@@ -894,66 +954,6 @@
     "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
     "published_at": "2026-12-19T05:05:00Z",
     "updated_at": "2026-12-19T05:50:17.969533Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41510,
-    "title": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
-    "authors": [
-      {
-        "name": "Marcia Smith",
-        "socials": null
-      }
-    ],
-    "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/",
-    "image_url": "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg",
-    "news_site": "SpacePolicyOnline.com",
-    "summary": "This evening the Senate passed the NASA Authorization Act of 2026, sending it to the President for approval. The bill endorses NASA’s plan to return astronauts to the Moon before […]",
-    "published_at": "2026-12-19T04:14:01Z",
-    "updated_at": "2026-12-19T04:20:12.510831Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41509,
-    "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg",
-    "news_site": "NASA",
-    "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
-    "published_at": "2026-12-19T03:21:02Z",
-    "updated_at": "2026-12-19T03:30:31.261188Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
-  },
-  {
-    "id": 41508,
-    "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-    "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg",
-    "news_site": "NASA",
-    "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
-    "published_at": "2026-12-18T23:22:21Z",
-    "updated_at": "2026-12-18T23:30:10.173331Z",
     "featured": false,
     "launches": [],
     "events": [],
