@@ -1,5 +1,25 @@
 [
   {
+    "id": 41565,
+    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+    "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
+    "news_site": "NASA",
+    "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+    "published_at": "2026-12-26T05:05:00Z",
+    "updated_at": "2026-12-26T05:50:10.993460Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
     "id": 41564,
     "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
     "authors": [
@@ -938,25 +958,5 @@
     "launches": [],
     "events": [],
     "detailed_news": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC). "
-  },
-  {
-    "id": 41517,
-    "title": "What’s Happening in Space Policy December 20-31, 2026",
-    "authors": [
-      {
-        "name": "Marcia Smith",
-        "socials": null
-      }
-    ],
-    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/",
-    "image_url": "https://spacepolicyonline.com/wp-content/uploads/2019/12/happy-holidays-penguin-300x234.png",
-    "news_site": "SpacePolicyOnline.com",
-    "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the rest of the year, December 20-31, 2026, and any insight we can offer about them. The House is scheduled to […]",
-    "published_at": "2026-12-20T16:29:04Z",
-    "updated_at": "2026-12-20T16:40:19.535422Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
   }
 ]
