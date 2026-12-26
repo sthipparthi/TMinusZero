@@ -1,5 +1,25 @@
 [
   {
+    "id": 41566,
+    "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+    "authors": [
+      {
+        "name": "Steven Young",
+        "socials": null
+      }
+    ],
+    "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+    "news_site": "Spaceflight Now",
+    "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).\n\n ",
+    "published_at": "2026-12-26T16:07:23Z",
+    "updated_at": "2026-12-26T16:20:21.430505Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).\n\n "
+  },
+  {
     "id": 41565,
     "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
     "authors": [
@@ -938,25 +958,5 @@
     "launches": [],
     "events": [],
     "detailed_news": ""
-  },
-  {
-    "id": 41518,
-    "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
-    "authors": [
-      {
-        "name": "Will Robinson-Smith",
-        "socials": null
-      }
-    ],
-    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-    "news_site": "Spaceflight Now",
-    "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC). ",
-    "published_at": "2026-12-20T23:40:59Z",
-    "updated_at": "2026-12-20T23:50:31.039802Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC). "
   }
 ]
