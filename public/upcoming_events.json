@@ -1,6 +1,6 @@
 {
-  "count": 6,
-  "last_updated": "2026-12-29T14:06:58.907965Z",
+  "count": 8,
+  "last_updated": "2026-12-29T22:54:40.555892Z",
   "source": "The Space Devs API (Enhanced)",
   "filter_criteria": "status.name == \"Go\"",
   "data_includes": [
@@ -10,7 +10,7 @@
     "Rocket manufacturer details & statistics",
     "Launch site details",
     "Media URLs",
-    "Empty AI summaries (6 failed/unavailable)"
+    "Empty AI summaries (8 failed/unavailable)"
   ],
   "launches": [
     {
@@ -153,6 +153,103 @@
       "ai_summary": ""
     },
     {
+      "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+      "name": "Falcon 9 Block 5 | NROL-159",
+      "status": "Go",
+      "net": "2027-01-12T18:20:00Z",
+      "window_start": "2027-01-12T18:20:00Z",
+      "window_end": "2027-01-12T18:50:00Z",
+      "lsp_name": "SpaceX",
+      "lsp_description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
+      "lsp_type": "Commercial",
+      "lsp_country": "USA",
+      "lsp_logo": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spacex_logo_20220826094919.png",
+      "mission_name": "NROL-159",
+      "mission_description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+      "mission_type": "Government/Top Secret",
+      "orbit": "Low Earth Orbit",
+      "launch_site": "Space Launch Complex 4E, Vandenberg SFB, CA, USA",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "rocket": "Falcon 9 Block 5",
+      "rocket_config_description": "Falcon 9 is a two-stage rocket designed and manufactured by SpaceX for the reliable and safe transport of satellites and the Dragon spacecraft into orbit. The Block 5 variant is the fifth major interval aimed at improving upon the ability for rapid reusability.",
+      "rocket_config_family": "Falcon",
+      "rocket_config_full_name": "Falcon 9 Block 5",
+      "rocket_config_total_launch_count": 659,
+      "rocket_config_successful_launches": 658,
+      "rocket_config_failed_launches": 1,
+      "rocket_config_pending_launches": 121,
+      "rocket_manufacturer_name": "SpaceX",
+      "rocket_manufacturer_type": "Commercial",
+      "rocket_manufacturer_description": "Space Exploration Technologies Corp., known as SpaceX, is an American aerospace manufacturer and space transport services company headquartered in Hawthorne, California. It was founded in 2002 by entrepreneur Elon Musk with the goal of reducing space transportation costs and enabling the colonization of Mars. SpaceX operates from many pads, on the East Coast of the US they operate from SLC-40 at Cape Canaveral Space Force Station and historic LC-39A at Kennedy Space Center. They also operate from SLC-4E at Vandenberg Space Force Base, California, usually for polar launches. Another launch site is being developed at Boca Chica, Texas.",
+      "rocket_manufacturer_total_launch_count": 760,
+      "rocket_manufacturer_successful_launches": 745,
+      "rocket_manufacturer_failed_launches": 15,
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
+      "infographic": null,
+      "url": "https://ll.thespacedevs.com/2.0.0/launch/cde8d0ac-6b26-4da7-8c96-58666b0ab26d/",
+      "webcast_live": false,
+      "probability": null,
+      "video_urls": [
+        {
+          "priority": 1,
+          "title": "SpaceX NROL-159",
+          "description": "On Tuesday January 12, 2027 at 18:20 UTC, SpaceX will launch the NROL-159 mission with a Falcon 9 Block 5 from Space Launch Complex 4E at Vandenberg SFB, CA, USA.\n\nDescription generated from the Launch Library 2 API.\n——————————————————————\nObject in the Launch Library 2 API: https://ll.thespacedevs.com/2.3.0/launches/cde8d0ac-6b26-4da7-8c96-58666b0ab26d/\nRelated news in the Spaceflight News API: https://api.spaceflightnewsapi.net/v4/articles/?launch=cde8d0ac-6b26-4da7-8c96-58666b0ab26d\n——————————————————————\n\nRehosted on YouTube by The Space Devs.\nSupport our work on https://www.patreon.com/TheSpaceDevs\n——————————————————————\nWebsite: https://thespacedevs.com\nX: https://x.com/thespacedevs\nDiscord: https://discord.com/invite/p7ntkNA\n——————————————————————\n\nOriginal video: https://x.com/i...",
+          "feature_image": "https://i.ytimg.com/vi/ebi99gdATvY/maxresdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=ebi99gdATvY"
+        },
+        {
+          "priority": 10,
+          "title": "NROL-159 Mission",
+          "description": "Livestream on X",
+          "feature_image": "https://pbs.twimg.com/media/Hau0JYJWIAAGxbu.jpg",
+          "url": "https://x.com/i/broadcasts/2LPVyKPjVJqlvv"
+        }
+      ],
+      "ai_summary": ""
+    },
+    {
+      "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
+      "name": "Atlas V N22 | Starliner-1",
+      "status": "Go",
+      "net": "2027-01-19T19:35:00Z",
+      "window_start": "2027-01-19T19:35:00Z",
+      "window_end": "2027-01-19T19:35:00Z",
+      "lsp_name": "United Launch Alliance",
+      "lsp_description": "United Launch Alliance (ULA) is a joint venture of Lockheed Martin Space Systems and Boeing Defense, Space & Security. ULA was formed in December 2006 by combining the teams at these companies which provide spacecraft launch services to the government of the United States. ULA launches from both coasts of the US. They launch their Atlas V vehicle from LC-41 in Cape Canaveral and LC-3E at Vandeberg. Their Delta IV launches from LC-37 at Cape Canaveral and LC-6 at Vandenberg.",
+      "lsp_type": "Commercial",
+      "lsp_country": "USA",
+      "lsp_logo": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/united2520launch2520alliance_logo_20210412195953.png",
+      "mission_name": "Starliner-1",
+      "mission_description": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
+      "mission_type": "Human Exploration",
+      "orbit": "Low Earth Orbit",
+      "launch_site": "Space Launch Complex 41, Cape Canaveral SFS, FL, USA",
+      "pad": "Space Launch Complex 41",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "rocket": "Atlas V N22",
+      "rocket_config_description": "The Atlas V N22 is a crew rated variant of the Atlas V 422 - it sports two solid motor strap on boosters with two liquid fueled stages. It will be primarly used to support NASA's Commercial Crew program by taking the CST-100 to orbit.",
+      "rocket_config_family": "Atlas",
+      "rocket_config_full_name": "Atlas V N22",
+      "rocket_config_total_launch_count": 3,
+      "rocket_config_successful_launches": 3,
+      "rocket_config_failed_launches": 0,
+      "rocket_config_pending_launches": 6,
+      "rocket_manufacturer_name": "United Launch Alliance",
+      "rocket_manufacturer_type": "Commercial",
+      "rocket_manufacturer_description": "United Launch Alliance (ULA) is a joint venture of Lockheed Martin Space Systems and Boeing Defense, Space & Security. ULA was formed in December 2006 by combining the teams at these companies which provide spacecraft launch services to the government of the United States. ULA launches from both coasts of the US. They launch their Atlas V vehicle from LC-41 in Cape Canaveral and LC-3E at Vandeberg. Their Delta IV launches from LC-37 at Cape Canaveral and LC-6 at Vandenberg.",
+      "rocket_manufacturer_total_launch_count": 176,
+      "rocket_manufacturer_successful_launches": 175,
+      "rocket_manufacturer_failed_launches": 1,
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/atlas_v_n22_image_20210813082339.jpeg",
+      "infographic": null,
+      "url": "https://ll.thespacedevs.com/2.0.0/launch/07e945c1-2ec6-4d29-a500-1afbe920440f/",
+      "webcast_live": false,
+      "probability": null,
+      "video_urls": [],
+      "ai_summary": ""
+    },
+    {
       "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
       "name": "KAIROS | JSDF SDA Demonstration satellite",
       "status": "Go",
@@ -280,7 +377,7 @@
   "ai_enhancement": "AI-powered summaries using facebook/bart-large-cnn (with robust error handling)",
   "ai_summary_stats": {
     "successful_summaries": 0,
-    "empty_summaries": 6,
-    "total_launches": 6
+    "empty_summaries": 8,
+    "total_launches": 8
   }
 }
