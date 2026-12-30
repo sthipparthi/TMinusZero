@@ -1,5 +1,25 @@
 [
   {
+    "id": 41624,
+    "title": "ISS Cooling Loop B Back in Operation",
+    "authors": [
+      {
+        "name": "Marcia Smith",
+        "socials": null
+      }
+    ],
+    "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/",
+    "image_url": "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
+    "news_site": "SpacePolicyOnline.com",
+    "summary": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk completed […]",
+    "published_at": "2026-12-29T23:04:41Z",
+    "updated_at": "2026-12-29T23:10:23.823127Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk completed […]"
+  },
+  {
     "id": 41623,
     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
     "authors": [
@@ -938,25 +958,5 @@
     "launches": [],
     "events": [],
     "detailed_news": "In the next-to-last week of 2026, launch providers plan to launch from various sites in…\nThe post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com."
-  },
-  {
-    "id": 41543,
-    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-    "authors": [
-      {
-        "name": "NASA",
-        "socials": null
-      }
-    ],
-    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-    "image_url": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
-    "news_site": "NASA",
-    "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
-    "published_at": "2026-12-22T22:28:49Z",
-    "updated_at": "2026-12-22T22:30:13.070205Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": ""
   }
 ]
