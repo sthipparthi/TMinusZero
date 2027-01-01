@@ -1,5 +1,25 @@
 [
   {
+    "id": 41639,
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "authors": [
+      {
+        "name": "NASA",
+        "socials": null
+      }
+    ],
+    "url": "https://www.nasa.gov/news-release/nasa/",
+    "image_url": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+    "news_site": "NASA",
+    "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
+    "published_at": "2027-01-01T03:02:03Z",
+    "updated_at": "2027-01-01T03:10:06.809747Z",
+    "featured": false,
+    "launches": [],
+    "events": [],
+    "detailed_news": ""
+  },
+  {
     "id": 41638,
     "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
     "authors": [
@@ -938,25 +958,5 @@
     "launches": [],
     "events": [],
     "detailed_news": ""
-  },
-  {
-    "id": 41558,
-    "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
-    "authors": [
-      {
-        "name": "William Harwood",
-        "socials": null
-      }
-    ],
-    "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
-    "image_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
-    "news_site": "Spaceflight Now",
-    "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement. ",
-    "published_at": "2026-12-24T01:34:58Z",
-    "updated_at": "2026-12-24T01:40:33.314113Z",
-    "featured": false,
-    "launches": [],
-    "events": [],
-    "detailed_news": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement. "
   }
 ]
